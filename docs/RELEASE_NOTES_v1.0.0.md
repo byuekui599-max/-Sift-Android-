@@ -23,7 +23,7 @@
 | APK 大小 | 3,716,274 字节（约 3.54 MB） |
 | SHA-256 | `C072CA3944EA0A589685DE412FE414E20B6028C46CE1D8352FCE1654D36FF885` |
 
-安装包文件名为 `去芜-v1.0.0-release.apk`，可从本版本 GitHub Release 的 Assets 区域下载。
+安装包文件名为 `quwu-v1.0.0-release.apk`，可从本版本 GitHub Release 的 Assets 区域下载。
 
 ## 校验说明
 
