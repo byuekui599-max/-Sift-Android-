@@ -6,7 +6,7 @@
 
 **去芜**是一款面向 Android 11 及以上用户的本地存储管理与清理工具。它用直白的图表、账单和清理指引，帮助用户看懂空间去向，并在尊重 Android 权限边界的前提下安全释放空间。项目不要求 Root，不申请联网权限，扫描与分析均在设备本地完成。
 
-> 当前版本：**v1.0.0**。安装包可从 [GitHub Releases](https://github.com/byuekui599-max/QuWu/releases/latest) 下载。
+> 当前版本：**v1.0.0**。安装包可从 [GitHub Releases](https://github.com/byuekui599-max/-Sift-Android-/releases/latest) 下载。
 
 ## 核心能力
 
