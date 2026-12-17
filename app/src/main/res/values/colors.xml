@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 「去芜」自适应图标背景色：精确匹配图标暖象牙白盘面均值，与前景无缝融合 -->
+    <color name="ic_launcher_background">#ECEBE5</color>
+</resources>

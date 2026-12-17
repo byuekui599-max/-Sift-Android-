@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">去芜</string>
+    <string name="picker_label">去芜 · 找文件</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- 允许通过 PublicStorageFileProvider 向外部应用只读授权公共外部存储文件 -->
+    <external-path
+        name="public_storage"
+        path="." />
+</paths>

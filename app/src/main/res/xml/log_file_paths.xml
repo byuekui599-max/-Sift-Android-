@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- 严格限定只允许分享 filesDir/logs/ 目录下的脱敏诊断日志 -->
+    <files-path
+        name="logs"
+        path="logs/" />
+</paths>

@@ -1,0 +1,47 @@
+# Gradle / Android Studio local files
+.gradle/
+.kotlin/
+.idea/
+*.iml
+local.properties
+captures/
+.cxx/
+
+# Build outputs and installable artifacts
+build/
+**/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Signing material and secrets
+keystore/
+**/keystore/
+keystore_backup/
+**/keystore_backup/
+keystore.properties
+**/keystore.properties
+keystore_info.txt
+**/keystore_info.txt
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.p8
+
+# Environment files, logs, and local toolchains
+.env
+.env.*
+*.log
+logs/
+worktool/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+

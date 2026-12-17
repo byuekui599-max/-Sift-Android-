@@ -1,0 +1,93 @@
+[
+  {
+    "packageName": "com.tencent.mm",
+    "appName": "微信",
+    "category": "社交聊天",
+    "oneLinePath": "打开微信 → 我 → 设置 → 通用 → 存储空间 → 点击「缓存」直接清理，再进「聊天记录」管理大视频/大文件",
+    "safetyNote": "「缓存」可无脑清理；「聊天记录」清理时记得只勾选早期的群聊视频和大文件，别误删重要文字记录。"
+  },
+  {
+    "packageName": "com.tencent.mobileqq",
+    "appName": "QQ",
+    "category": "社交聊天",
+    "oneLinePath": "打开 QQ → 左上角头像 → 设置 → 通用 → 存储空间 → 清理缓存，并清理不常用的群文件/短视频缓存",
+    "safetyNote": "QQ 群图片和表情缓存通常很大，清缓存不丢正常消息；过期群文件可放心删。"
+  },
+  {
+    "packageName": "com.ss.android.ugc.aweme",
+    "appName": "抖音",
+    "category": "短视频",
+    "oneLinePath": "打开抖音 → 我 → 右上角三道杠 → 设置 → 清理占用空间 → 清理「临时文件/观看缓存」",
+    "safetyNote": "草稿箱里的未发布作品千万看清再动，临时观看缓存可全清，随时能释放数 GB。"
+  },
+  {
+    "packageName": "com.smile.gifmaker",
+    "appName": "快手",
+    "category": "短视频",
+    "oneLinePath": "打开快手 → 侧边栏 → 设置 → 清除缓存",
+    "safetyNote": "播放缓存清掉不影响账号、关注和已发布的视频。"
+  },
+  {
+    "packageName": "tv.danmaku.bili",
+    "appName": "哔哩哔哩",
+    "category": "视频社区",
+    "oneLinePath": "打开 B 站 → 我的 → 设置 → 其他设置 → 清理缓存；另检查「我的 → 离线缓存」删掉看过的番剧",
+    "safetyNote": "很多时候 B 站占十几 GB 是因为以前缓存的番剧忘删了，去「离线缓存」最管用。"
+  },
+  {
+    "packageName": "com.xingin.xhs",
+    "appName": "小红书",
+    "category": "生活方式",
+    "oneLinePath": "打开小红书 → 我 → 左上角菜单 → 设置 → 通用设置 → 清理缓存",
+    "safetyNote": "清理缓存不会影响收藏夹、笔记和草稿（草稿谨慎）。"
+  },
+  {
+    "packageName": "com.taobao.taobao",
+    "appName": "淘宝",
+    "category": "购物电商",
+    "oneLinePath": "打开淘宝 → 我的淘宝 → 右上角设置 → 通用 → 清除缓存",
+    "safetyNote": "商品大图和直播预加载缓存极大，清空缓存后完全不影响订单和购物车。"
+  },
+  {
+    "packageName": "com.eg.android.AlipayGphone",
+    "appName": "支付宝",
+    "category": "生活支付",
+    "oneLinePath": "打开支付宝 → 我的 → 右上角设置 → 通用 → 存储空间管理 → 清理缓存",
+    "safetyNote": "账单记录和余额都在云端，清理本地缓存绝对安全。"
+  },
+  {
+    "packageName": "com.netease.cloudmusic",
+    "appName": "网易云音乐",
+    "category": "音乐音频",
+    "oneLinePath": "打开网易云 → 侧边栏 → 设置 → 清除缓存；已听完的离线歌曲在「本地/下载」按需删除",
+    "safetyNote": "音质越高缓存越大，清空播放缓存后喜欢的歌单依然在云端。"
+  },
+  {
+    "packageName": "com.miHoYo.Yuanshen",
+    "appName": "原神",
+    "category": "大型手游",
+    "oneLinePath": "进入游戏 → 派蒙菜单 → 设置 → 资源 → 过往任务资源管理 → 一键卸载已完成的剧情资源",
+    "safetyNote": "不要在手机系统里强删游戏数据包！用游戏自带的「过往任务资源清理」能安全瘦身好几个 GB 且不影响存档。"
+  },
+  {
+    "packageName": "com.tencent.tmgp.sgame",
+    "appName": "王者荣耀",
+    "category": "大型手游",
+    "oneLinePath": "游戏内设置 → 下载管理 → 清理不常用的「赛事回放 / 英雄展示资源 / 语音包」",
+    "safetyNote": "只按需关闭高画质扩展资源和回放录像，不影响段位、皮肤和好友。"
+  },
+  {
+    "packageName": "com.tencent.tmgp.pubgmhd",
+    "appName": "和平精英",
+    "category": "大型手游",
+    "oneLinePath": "游戏大厅右下角 → 设置 → 下载设置 → 删除不玩的地图扩展包与老旧精彩时刻录像",
+    "safetyNote": "删除多余地图包和本地录像就能释放数 GB，下次想玩再下回来即可。"
+  },
+  {
+    "packageName": "com.miHoYo.hkrpg",
+    "appName": "崩坏：星穹铁道",
+    "category": "大型手游",
+    "oneLinePath": "进入游戏 → 手机菜单 → 设置 → 账号/资源设置 → 清理过往任务资源",
+    "safetyNote": "已通关的主线剧情和动画资源体积很大，游戏内官方工具清理既安全又彻底。"
+  }
+]
